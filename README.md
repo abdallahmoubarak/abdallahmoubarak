@@ -269,7 +269,7 @@
   <tr>
     <td><h4>Want to see more !?</h4></td>
     <td>
-      <a href="https://abdallah.mobi/My%20Work"
+      <a href="https://abdallah.mobi/mywork"
         >link</a
       >
     </td>
